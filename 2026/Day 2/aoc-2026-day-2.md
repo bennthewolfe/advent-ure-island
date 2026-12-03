@@ -3,12 +3,12 @@ https://adventofcode.com/2026/day/2
 
 | Property | Score |
 |-------|---------|
-|*Difficulty* :|★★★★★☆☆☆☆☆|
-|*Fun* :|★★★★★☆☆☆☆☆|
-|*Time* :| Long (~3 hrs)|
-|*Overall* :|★★★★★☆☆☆☆☆|
+|*Difficulty* :|★★☆☆☆|
+|*Fun* :|★★★★★|
+|*Time* :| Short (~2 hrs)|
+|*Overall* :|★★★★★|
 
-⭐⭐⭐⭐⭐ 🌟🌟🌟🌟🌟 ☆☆☆☆☆ ★★★★★
+⭐⭐⭐⭐⭐
 
 ## Part 1
 ---
@@ -27,14 +27,14 @@ https://adventofcode.com/2026/day/2
 
 ## Part 2
 ---
-*Backstory* : 
+*Backstory* : You have to rearrange the order to move the farthest distance.
 
-*Strategy Selected* : 
+*Strategy Selected* : This feels like a custom sort, pull all the r, then v, then b, etc.  Convceivably, you don't even need to actually rearrange the string.
 
 ## Core Concepts :
 ---
 *Puzzle Keys* :
-- [Description](http://bennthewolfe.com) - Source.Net - Description
+- [MDN - Array Sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) - Sort Docs
 - 
 
 ## Alternative Strategies
